@@ -19,6 +19,7 @@ print("Location: " + location)
 print("Food: " + food_ordered)
 print("Size: " + food_portion)
 print("Quantity: " + quantity)
+print("Drink: " + drink_ordered)
 
 print("==============================")
 print("Thank you for buying from us.")
